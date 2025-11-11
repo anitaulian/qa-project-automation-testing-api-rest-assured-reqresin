@@ -1,0 +1,2 @@
+Test failed: deleteUser
+Error: Expected status code 200 for successful registration expected [200] but found [204]

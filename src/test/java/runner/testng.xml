@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="API Test Suite" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="core.ApiTestListener"/>
+    </listeners>
+    <test name="CRUD User Tests">
+        <classes>
+            <class name="tests.restapi.GetAllUsersTest"/>
+            <class name="tests.restapi.GetUserByIdTest"/>
+            <class name="tests.restapi.CreateUserAsIsTest"/>
+            <class name="tests.restapi.UpdateUserAsIsTest"/>
+            <class name="tests.restapi.CreateUserTest"/>
+            <class name="tests.restapi.DeleteUserTest"/>
+        </classes>
+    </test>
+</suite>

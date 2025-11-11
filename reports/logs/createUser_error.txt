@@ -1,0 +1,2 @@
+Test failed: createUser
+Error: Expected status code 200 for successful registration expected [200] but found [400]
